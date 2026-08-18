@@ -25,15 +25,15 @@ const apps = [
 ];
 
 function getStudentDisplayName(profile) {
-  return profile.name?.trim() || "Student";
+  return profile.fullName?.trim() || "Student";
 }
 
 function getAppCardClass(app) {
-  return app.notifications === 0 ? "app-card" : "app-card";
+  return app.notifications === 0 ? "app-crad" : "app-card";
 }
 
 function getNotificationCount(app) {
-  return Number(app.notifications || 0);
+  return Number(app.notificationCount || 0);
 }
 
 function Sidebar() {
@@ -116,7 +116,7 @@ function AppCard({ app }) {
 }
 
 export default function App() {
-  const visibleApps = apps.slice(0, 13);
+  const visibleApps = apps.slice(0, 10);
 
   return (
     <div className="shell">
